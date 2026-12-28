@@ -1,0 +1,32 @@
+# Local engine and validation cache
+/third_party/cocos2d-x/
+/.cache/
+
+# Out-of-source builds and generated CMake files
+/build/
+/build-*/
+/out/
+/cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+Testing/
+CMakeUserPresets.json
+*.obj
+*.pdb
+*.ilk
+*.exe
+
+# Local IDE and machine settings
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.local
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db

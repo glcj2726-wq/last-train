@@ -1,0 +1,10 @@
+[
+  {"id":1,"name":"射击","cost":1,"effects":[["Damage","SelectedEnemy",5]]},
+  {"id":2,"name":"重炮","cost":2,"effects":[["Damage","SelectedEnemy",12]]},
+  {"id":3,"name":"防御","cost":1,"effects":[["Shield","Self",5]]},
+  {"id":4,"name":"加固车厢","cost":1,"effects":[["Shield","Train",6]]},
+  {"id":5,"name":"毒气弹","cost":1,"effects":[["Poison","SelectedEnemy",4]]},
+  {"id":6,"name":"掩护射击","cost":2,"effects":[["Shield","Train",6],["Damage","SelectedEnemy",6]]},
+  {"id":7,"name":"腐蚀弹","cost":2,"effects":[["Damage","SelectedEnemy",6],["Poison","SelectedEnemy",3]]},
+  {"id":8,"name":"毒素催化","cost":1,"effects":[["Detonate","SelectedEnemy",2]]}
+]
